@@ -8,7 +8,7 @@
 ============================================================ */
 const CUSTOMERS = {
     '1234567890': {
-        name: 'CV. S*** M***',
+        name: 'A*** S***',
         city: 'Banjarmasin',
         package: 'IndiBiz High Speed 100Mbps',
         months: {
@@ -18,7 +18,7 @@ const CUSTOMERS = {
         }
     },
     '0987654321': {
-        name: 'PT. M*** B***',
+        name: 'B*** R***',
         city: 'Balikpapan',
         package: 'IndiBiz Basic 50Mbps',
         months: {
@@ -28,7 +28,7 @@ const CUSTOMERS = {
         }
     },
     '1122334455': {
-        name: 'UD. S*** J***',
+        name: 'C*** D***',
         city: 'Pontianak',
         package: 'IndiBiz Pro 200Mbps',
         months: {
@@ -38,7 +38,7 @@ const CUSTOMERS = {
         }
     },
     '5544332211': {
-        name: 'Toko B*** S***',
+        name: 'D*** K***',
         city: 'Samarinda',
         package: 'IndiBiz Basic 50Mbps',
         months: {
@@ -50,16 +50,16 @@ const CUSTOMERS = {
 };
 
 const TOP_CUSTOMERS_DATA = [
-    { rank: 1, name: "CV. S*** M***", no: "1234567890", city: "Banjarmasin", points: 12540, status: "top" },
-    { rank: 2, name: "PT. M*** B***", no: "0987654321", city: "Balikpapan", points: 9850, status: "top" },
-    { rank: 3, name: "UD. S*** J***", no: "1122334455", city: "Pontianak", points: 8320, status: "top" },
-    { rank: 4, name: "Toko B*** S***", no: "5544332211", city: "Samarinda", points: 7100, status: "active" },
-    { rank: 5, name: "CV. B*** U***", no: "3344556677", city: "Palangkaraya", points: 6840, status: "active" },
-    { rank: 6, name: "T*** E*** P***", no: "5566778899", city: "Tarakan", points: 6200, status: "active" },
-    { rank: 7, name: "PT. G*** N***", no: "4455667788", city: "Singkawang", points: 5980, status: "active" },
-    { rank: 8, name: "UD. H*** B***", no: "6677889900", city: "Bontang", points: 5430, status: "active" },
-    { rank: 9, name: "CV. M*** S***", no: "7788990011", city: "Banjarbaru", points: 4960, status: "active" },
-    { rank: 10, name: "PT. M*** A***", no: "8899001122", city: "Tenggarong", points: 4520, status: "active" },
+    { rank: 1, name: "A*** S***", no: "1234567890", city: "Banjarmasin", points: 12540, status: "top" },
+    { rank: 2, name: "B*** R***", no: "0987654321", city: "Balikpapan", points: 9850, status: "top" },
+    { rank: 3, name: "C*** D***", no: "1122334455", city: "Pontianak", points: 8320, status: "top" },
+    { rank: 4, name: "D*** K***", no: "5544332211", city: "Samarinda", points: 7100, status: "active" },
+    { rank: 5, name: "E*** P***", no: "3344556677", city: "Palangkaraya", points: 6840, status: "active" },
+    { rank: 6, name: "F*** L***", no: "5566778899", city: "Tarakan", points: 6200, status: "active" },
+    { rank: 7, name: "G*** M***", no: "4455667788", city: "Singkawang", points: 5980, status: "active" },
+    { rank: 8, name: "H*** T***", no: "6677889900", city: "Bontang", points: 5430, status: "active" },
+    { rank: 9, name: "I*** W***", no: "7788990011", city: "Banjarbaru", points: 4960, status: "active" },
+    { rank: 10, name: "J*** S***", no: "8899001122", city: "Tenggarong", points: 4520, status: "active" },
 ];
 
 /* ============================================================
@@ -134,7 +134,7 @@ function goToSlide(idx) {
     const containerWidth = sliderContainer.clientWidth;
     const slideWidth = slide.clientWidth;
     const slideOffset = slide.offsetLeft;
-    
+
     const scrollToX = slideOffset - (containerWidth / 2) + (slideWidth / 2);
 
     sliderContainer.scrollTo({
